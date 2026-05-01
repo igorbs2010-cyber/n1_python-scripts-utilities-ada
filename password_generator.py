@@ -45,7 +45,8 @@ def random_passwd(length):
 
     secure_random.shuffle(password)
 
-    return f'senha: {"".join(password)}'
+    generated_password = "".join(password)
+    return f"senha gerada com sucesso (comprimento: {len(generated_password)})"
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate a random password of specified length.")
